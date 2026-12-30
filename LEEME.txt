@@ -1,0 +1,14 @@
+RETO 102 DÍAS — PWA
+
+Inicio: 30 de diciembre de 2026 (Día 1)
+Final: 10 de abril de 2027 (Día 102), ambos inclusive.
+
+Archivos que deben estar en la raíz del repositorio GitHub:
+- index.html
+- manifest.webmanifest
+- sw.js
+- carpeta icons (icon-192.png e icon-512.png)
+
+La aplicación selecciona automáticamente el día actual al abrirse. Los registros se guardan en el almacenamiento local del navegador con la misma clave que la versión anterior: reto101-honor200lite-v1.
+
+Para instalar: publicar el repositorio con GitHub Pages (HTTPS), abrir la URL de Pages en Chrome Android y elegir Instalar aplicación / Añadir a pantalla de inicio.
